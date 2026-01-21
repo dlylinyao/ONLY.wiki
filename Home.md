@@ -13,8 +13,8 @@ Welcome to the ONLY wiki!
 1. Team meeting: Project planning and task allocation
 
 * **Date:** 21/01/2026
-* **Number of hours:** 2
+* **Number of hours:** 3
 * **Name of team member:** Oona
 * **Brief note on what you worked on:**
 1. Issue #12, boolean search on our data
-2. Extracted urls for all of the news title information we extracted on week1, edited the week1 code and pushed the changes to develop branch. This task was preparation for Issue #15, that is, extracting the summaries. 
+2. Issue #15, Extracted urls and their body of text for all titles that we extracted on week1, edited the week1 code and pushed the changes to develop branch. We would essentially only want the summaries but I can't do that for some reason.
