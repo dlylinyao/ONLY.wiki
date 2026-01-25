@@ -12,9 +12,23 @@ Welcome to the ONLY wiki!
 * **Brief note on what you worked on:**
 1. Team meeting: Project planning and task allocation
 
+* **Date:** 19/01/2026
+* **Number of hours:** 1
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+1. Team meeting: Project planning and task allocation
+
 * **Date:** 21/01/2026
 * **Number of hours:** 3
 * **Name of team member:** Oona
 * **Brief note on what you worked on:**
 1. Issue #12, boolean search on our data
 2. Issue #15, Extracted urls and their body of text for all titles that we extracted on week1, edited the week1 code and pushed the changes to develop branch. We would essentially only want the summaries but I can't do that for some reason.
+
+* **Date:** 25/01/2026
+* **Number of hours:** 5
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+1. Issue #14, finished the program and ask for input
+2. Merged and polished scraper program
+3. Reorganized project directory
