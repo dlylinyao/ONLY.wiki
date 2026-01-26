@@ -32,3 +32,10 @@ Welcome to the ONLY wiki!
 1. Issue #14, finished the program and ask for input
 2. Merged and polished scraper program
 3. Reorganized project directory
+
+* **Date:** 26/01/2026
+* **Number of hours:** 2
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+1. Team meeting: Project planning and task allocation
+2. Issue #17, implement relevance ranking and cosine similarity
