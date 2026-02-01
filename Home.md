@@ -39,3 +39,25 @@ Welcome to the ONLY wiki!
 * **Brief note on what you worked on:**
 1. Team meeting: Project planning and task allocation
 2. Issue #17, implement relevance ranking and cosine similarity
+
+* **Date:** 26/01/2026
+* **Number of hours:** 1,5
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+1. Team meeting: Project planning and task allocation
+2. Wrote instructions for our team for how to use and switch between branches on Git
+
+* **Date:** 31/01/2026
+* **Number of hours:** 3
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+1. Tried to solve an issue with Numpy/torch installations to make the code with semantic search (made by Yuxin and Linyao) run on my own computer. I was really tired so it took quite a while to figure out.
+2. Got started with adding wildcard option to boolean search
+
+* **Date:** 01/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+1. Finished the wildcard task. (It needs fine-tuning for wildcards inside a word)
+
+
