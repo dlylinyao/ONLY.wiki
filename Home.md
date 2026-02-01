@@ -66,3 +66,15 @@ Welcome to the ONLY wiki!
 * **Brief note on what you worked on:**
 1. Finalizing the works of this week
 2. Improve wildcard search
+
+* **Date:** 26/01/2026
+* **Number of hours:** 1
+* **Name of team member:** Linyao
+* **Brief note on what you worked on:**
+1. Team meeting: Project planning and task allocation
+
+* **Date:** 28/01/2026
+* **Number of hours:** 3
+* **Name of team member:** Linyao
+* **Brief note on what you worked on:**
+1. #issue 18： Improve the search engine's recall and precision by implementing Stemming nd Multi-word phrases.
