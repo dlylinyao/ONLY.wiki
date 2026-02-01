@@ -60,4 +60,9 @@ Welcome to the ONLY wiki!
 * **Brief note on what you worked on:**
 1. Finished the wildcard task. (It needs fine-tuning for wildcards inside a word)
 
-
+* **Date:** 01/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+1. Finalizing the works of this week
+2. Improve wildcard search
