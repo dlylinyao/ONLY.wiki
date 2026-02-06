@@ -78,3 +78,18 @@ Welcome to the ONLY wiki!
 * **Name of team member:** Linyao
 * **Brief note on what you worked on:**
 1. #issue 18： Improve the search engine's recall and precision by implementing Stemming nd Multi-word phrases.
+
+* **Date:** 02/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Linyao
+* **Brief note on what you worked on:**
+1. Team meeting: Project planning and task allocation
+
+* **Date:** 06/02/2026
+* **Number of hours:** 5
+* **Name of team member:** Linyao
+* **Brief note on what you worked on:**
+1. Integrate Flask backend and connect TF-IDF search to web UI #25
+- Update Week3_relevance_ranking.py to search_engine_tfidf.py(run test_engine.py to test )
+- Update Week4_UI_initial_draft.html and put it in a new folder templates
+- Create week4_only_app.py
