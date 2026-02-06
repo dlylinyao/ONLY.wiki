@@ -93,3 +93,39 @@ Welcome to the ONLY wiki!
 - Update Week3_relevance_ranking.py to search_engine_tfidf.py(run test_engine.py to test )
 - Update Week4_UI_initial_draft.html and put it in a new folder templates
 - Create week4_only_app.py
+
+* **Date:** 02/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+1. Team meeting, project planning and task allocation. Trying to ssh with vscode.
+
+* **Date:** 04/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+1. Tried to debug vscode ssh. No success. 
+
+* **Date:** 05/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+1. Teaching myself how to do a sentiment analysis with a model from HuggingFace. 
+2. Trying out different models to see which would fit our project but would be lightweight, because ssh didn't work for me so far.
+Faced some issues here as some models I wanted to try didn't load.
+3. Debugging some Numpy/Torch installation conflict (again!?), but it didn't solve why some models didn't work.
+
+
+* **Date:** 06/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+1. Issue #24, Implemented sentence analysis to our data scraper:
+-full text of news gets analyzed 
+-every article gets either a 1 or 0 based on if their label and score pass the threshold 
+-news with 1 go into another csv file
+-unfiltered dataset gets still stored 
+
+
+
+
