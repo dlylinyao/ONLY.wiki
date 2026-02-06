@@ -121,10 +121,10 @@ Faced some issues here as some models I wanted to try didn't load.
 * **Name of team member:** Oona
 * **Brief note on what you worked on:**
 1. Issue #24, Implemented sentence analysis using distillbert to our data scraper:
--full text of news gets analyzed 
--every article gets either a 1 or 0 based on if their label and score passes the threshold 
--news with 1 go into another "filtered" csv file 
--unfiltered dataset gets still stored 
+- full text of news gets analyzed 
+- every article gets either a 1 or 0 based on if their label and score passes the threshold 
+- news with 1 go into another "filtered" csv file 
+- unfiltered dataset gets still stored 
 
 
 
