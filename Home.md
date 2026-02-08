@@ -138,4 +138,5 @@ Faced some issues here as some models I wanted to try didn't load.
 * **Number of hours:** 2
 * **Name of team member:** Yuxin
 * **Brief note on what you worked on:**
-1. Primarily implemented RAG.
+1. #23 Primarily implemented RAG. 
+- Progress: Llama was deployed successfully, and generation results need to be evaluated further.
