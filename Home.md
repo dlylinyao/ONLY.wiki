@@ -126,6 +126,14 @@ Faced some issues here as some models I wanted to try didn't load.
 - news with 1 go into another "filtered" csv file 
 - unfiltered dataset gets still stored 
 
+* **Date:** 02/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+Team meeting and project plan.
 
-
-
+* **Date:** 07/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+Primarily implemented LLM RAG.
