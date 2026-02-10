@@ -141,11 +141,13 @@ Faced some issues here as some models I wanted to try didn't load.
 1. #23 Primarily implemented RAG. 
 - Progress: Llama was deployed successfully, and generation results need to be evaluated further.
 
+
 * **Date:** 09/02/2026
 * **Number of hours:** 1
 * **Name of team member:** Oona
 * **Brief note on what you worked on:**
 Team meeting and task allocation
+
 
 * **Date:** 10/02/2026
 * **Number of hours:** 1,5
