@@ -1,4 +1,4 @@
-Welcome to the ONLY wiki!
+# Welcome to the ONLY wiki!
 * **Date:** 19/01/2026
 * **Number of hours:** 4
 * **Name of team member:** Linyao
