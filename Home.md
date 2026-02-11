@@ -160,7 +160,8 @@ Team meeting and task allocation
 
 
 * **Date:** 11/02/2026
-* **Number of hours:** 1
+* **Number of hours:** 1,5
 * **Name of team member:** Oona
 * **Brief note on what you worked on:**
 1. Completed issue #28
+2. Solved the Ollama issue (Yuxin helped me) and tried it out to see if we need to make our sentiment analysis more strict or change the prompt. We do. 
