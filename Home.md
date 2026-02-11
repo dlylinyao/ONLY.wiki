@@ -157,3 +157,10 @@ Team meeting and task allocation
 2. To make it easier to see which news are filtered out edited the scraper to also store the filtered out news in a separate file.
 3. Looked into our RAG draft to see what kind of definition it would give for topics that do not get filtered out at the moment but might not be appropriate for satire, but I had a issue with ollama I did not manage to fix myself.
 4. Opened some further issues about testing and documentation for next week or this week if we have time.
+
+
+* **Date:** 11/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+1. Completed issue #28
