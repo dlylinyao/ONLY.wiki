@@ -165,3 +165,9 @@ Team meeting and task allocation
 * **Brief note on what you worked on:**
 1. Completed issue #28
 2. Solved the Ollama issue (Yuxin helped me) and tried it out to see if we need to make our sentiment analysis more strict or change the prompt. We do. 
+
+* **Date:** 12/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+1. Combined Niki's scraper that extracts all categories to our app pipeline.
