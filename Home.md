@@ -171,3 +171,18 @@ Team meeting and task allocation
 * **Name of team member:** Oona
 * **Brief note on what you worked on:**
 1. Combined Niki's scraper that extracts all categories to our app pipeline.
+
+* **Date:** 09/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Linyao
+* **Brief note on what you worked on:**
+Team meeting and task allocation
+
+* **Date:** 15/02/2026
+* **Number of hours:** 3
+* **Name of team member:** Linyao
+* **Brief note on what you worked on:**
+- Added search mode dropdown (TF-IDF, Boolean, Semantic) inside the search bar.
+- Enabled 'Enter' key support to trigger search.
+- Hidden score display in search results for a cleaner look.
+- Implemented 24h auto-scrape logic (currently commented out).
