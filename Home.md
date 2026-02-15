@@ -186,3 +186,21 @@ Team meeting and task allocation
 - Enabled 'Enter' key support to trigger search.
 - Hidden score display in search results for a cleaner look.
 - Implemented 24h auto-scrape logic (currently commented out).
+
+* **Date:** 09/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+Team meeting and task allocation
+
+* **Date:** 14/02/2026
+* **Number of hours:** 3
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+- Implemented the topic modeling script
+
+* **Date:** 15/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+- Designed the UI of plotting
