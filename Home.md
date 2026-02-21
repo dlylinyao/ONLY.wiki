@@ -221,7 +221,7 @@ Successfully integrated the RAG model and Plotting (topic clustering) modules in
 * **Number of hours:** 3.5
 * **Name of team member:** Linyao
 * **Brief note on what you worked on:**
--Feature Integration: Successfully integrated the RAG model and Plotting (topic clustering) modules into the backend.
 -Data Pipeline Update: Automated the daily news scraping upon system startup and fixed file path issues. Extended the scraping timeframe to 30 days to gather more data for clustering.
 -UI Optimization: Improved the frontend UI design and page transition logic to enhance the overall user experience.
+-Repository Management: Cleaned up the existing codebase by archiving legacy code into an old_main branch, ensuring the main branch only contains clean, runnable, and production-ready app files.
 
