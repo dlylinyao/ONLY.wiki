@@ -251,4 +251,35 @@ Wrote a brief introduction to our readme and explained how our scraper and senti
 * **Brief note on what you worked on:**
 1. Discuss and prepare the presentation 
  
+* **Date:** 16/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+- Team meeting and task allocation
 
+* **Date:** 17/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+- Combined plotting to UI
+
+* **Date:** 18/02/2026
+* **Number of hours:** 3
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+- Continued to combine plotting to UI
+- Prompt Engineering: Set Esther eggs output for exceptional user inputs
+
+* **Date:** 21/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+- Refined UI layout
+
+* **Date:** 22/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Yuxin
+* **Brief note on what you worked on:**
+- Debugging of filename crisis
+- Write README: RAG,Plotting and Summary parts
+- Prepare for Demo
