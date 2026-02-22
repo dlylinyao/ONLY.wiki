@@ -225,3 +225,23 @@ Successfully integrated the RAG model and Plotting (topic clustering) modules in
 -UI Optimization: Improved the frontend UI design and page transition logic to enhance the overall user experience.
 -Repository Management: Cleaned up the existing codebase by archiving legacy code into an old_main branch, ensuring the main branch only contains clean, runnable, and production-ready app files.
 
+* **Date:** 16/02/2026
+* **Number of hours:** 3
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+Tried to figure out why week1 scraper logic doesn't work on all categories and why Niki's new scraper does. 
+
+* **Date:** 17/02/2026
+* **Number of hours:** 4
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+1. Implemented timestamp filtering to our scraper.
+2. Prepared our pitch
+
+* **Date:** 22/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+Wrote a brief introduction to our readme and explained how our scraper and sentiment analysis functions and added sections for all of our features too.
+ 
+
