@@ -249,7 +249,8 @@ Wrote a brief introduction to our readme and explained how our scraper and senti
 * **Number of hours:** 2
 * **Name of team member:** Linyao
 * **Brief note on what you worked on:**
-1. Discuss and prepare the presentation 
+1. Wrote how Flask works in our README file
+2. Discuss and prepare the presentation 
  
 * **Date:** 16/02/2026
 * **Number of hours:** 1
