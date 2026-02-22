@@ -218,12 +218,13 @@ Team meeting and task allocation
 Successfully integrated the RAG model and Plotting (topic clustering) modules into the backend.
 
 * **Date:** 21/02/2026
-* **Number of hours:** 3.5
+* **Number of hours:** 5
 * **Name of team member:** Linyao
 * **Brief note on what you worked on:**
 -Data Pipeline Update: Automated the daily news scraping upon system startup and fixed file path issues. Extended the scraping timeframe to 30 days to gather more data for clustering.
 -UI Optimization: Improved the frontend UI design and page transition logic to enhance the overall user experience.
 -Repository Management: Cleaned up the existing codebase by archiving legacy code into an old_main branch, ensuring the main branch only contains clean, runnable, and production-ready app files.
+-Wrote the user instructions
 
 * **Date:** 16/02/2026
 * **Number of hours:** 3
@@ -243,5 +244,11 @@ Tried to figure out why week1 scraper logic doesn't work on all categories and w
 * **Name of team member:** Oona
 * **Brief note on what you worked on:**
 Wrote a brief introduction to our readme and explained how our scraper and sentiment analysis functions and added sections for all of our features too.
+
+* **Date:** 21/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Linyao
+* **Brief note on what you worked on:**
+-Discuss and prepare the presentation 
  
 
