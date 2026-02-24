@@ -284,3 +284,16 @@ Wrote a brief introduction to our readme and explained how our scraper and senti
 - Debugging of filename crisis
 - Write README: RAG,Plotting and Summary parts
 - Prepare for Demo
+
+
+* **Date:** 23/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+Last minute filename debugging for demo and running the app at midnight so that the scraper would be run for the demo.
+
+* **Date:** 24/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+Issue 44. Found out that I definitely don't know how to block the user from leaving the page and made a quick fix for this issue. 
