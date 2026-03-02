@@ -305,10 +305,10 @@ Wrote a brief introduction to our readme and explained how our scraper and senti
 - Set up initial structure to our paper 
 
 * **Date:** 26/02/2026
-* **Number of hours:** 2
+* **Number of hours:** 3
 * **Name of team member:** Oona
 * **Brief note on what you worked on:**
-- Wrote filtering and initial things to intro 
+- Wrote filtering and initial things to intro (was very slow about thinking and I was on the train so 3 hours is how much I used but this was more like 1 hour job)
 
 * **Date:** 28/02/2026
 * **Number of hours:** 1
