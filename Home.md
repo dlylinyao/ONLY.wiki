@@ -297,3 +297,34 @@ Wrote a brief introduction to our readme and explained how our scraper and senti
 * **Name of team member:** Oona
 * **Brief note on what you worked on:**
 - Issue 44. Found out that I definitely don't know how to block the user from leaving the page and made a quick fix for this issue. 
+
+* **Date:** 25/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+- Set up initial structure to our paper 
+
+* **Date:** 26/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+- Wrote filtering and initial things to intro 
+
+* **Date:** 28/02/2026
+* **Number of hours:** 1
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+- Recruited friends to annotate and came up with a title we won't use
+
+* **Date:** 28/02/2026
+* **Number of hours:** 2
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+- Made evaluation pipeline 
+
+* **Date:** 2/03/2026
+* **Number of hours:** 2
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+-  Made the no RAG script and connected it to evaluation.py
+-  task allocation
