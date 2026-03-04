@@ -327,4 +327,18 @@ Wrote a brief introduction to our readme and explained how our scraper and senti
 * **Name of team member:** Oona
 * **Brief note on what you worked on:**
 -  Made the no RAG script and connected it to evaluation.py
--  task allocation
+-  task allocation 
+
+* **Date:** 3/03/2026
+* **Number of hours:** 3
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+-  Writing, rethinking structure and task allocation
+
+* **Date:** 4/03/2026
+* **Number of hours:** 1
+* **Name of team member:** Oona
+* **Brief note on what you worked on:**
+- Troubleshooting section for readme
+
+
